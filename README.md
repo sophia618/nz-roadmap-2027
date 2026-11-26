@@ -17,7 +17,7 @@
 
 ## 说明
 
-航班与巴士时间以出票和运营方最终通知为准。已记录航班：彭 `AC791 + QF3194`、`UA731 + UA8292`；索 `CA687`、`NZ550 + CA784`。酒店目前为建议住宿，并非已确认订单。
+航班与巴士时间以出票和运营方最终通知为准。已记录航班：彭 `AC791 + QF3194`、`UA731 + UA8292`；索 `CA687`、`NZ550 + CA784`。已确认住宿单独标出，其余仍为建议名单。
 
 酒店品牌按官方酒店目录核对。截至 2026-11-18，[万豪新西兰酒店目录](https://www.marriott.com/en-us/hotel-sitemap/new-zealand-hotel-sitemap)仅列出奥克兰的 JW Marriott Auckland 和 Four Points by Sheraton Auckland；皇后镇暂无万豪系酒店。
 
@@ -31,7 +31,7 @@
 
 2/12 皇后镇到蒂卡波计划乘 `InterCity 08:05-12:05`。
 
-2/13 晚 Dark Sky 推荐 Crater Experience（English）22:30 开始、75 分钟，NZD 139/人，含 Cowan’s Private Observatory 接驳。Crater 与 Summit 都位于 Aoraki Mackenzie 国际暗夜保护区；Summit 位于保护区核心的约翰山山顶，为 NZD 239、1 小时 45 分，包含专业天文台和 16 英寸望远镜，但本次 2/13 只剩凌晨场，会明显压缩睡眠，因此只列为体验升级参考。2/12 Crater 仅日语团，不列入。
+2/13 晚已改住库克山，不再安排蒂卡波 Dark Sky Project。可向 Hermitage 确认 Big Sky Stargazing 是否开放；若没有合适团，天气好时在酒店周边安全区域自由观星。
 
 页面只读，不包含在线编辑、账号、订单号或个人信息。
 
