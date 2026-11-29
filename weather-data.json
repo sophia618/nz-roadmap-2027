@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-11-28T20:03:50.129Z",
+  "generated_at": "2026-11-29T01:16:46.176Z",
   "source": "Open-Meteo",
   "locations": {
     "auckland": {
-      "time": "2026-11-29T09:00",
-      "temp": 19.4,
-      "apparent": 19,
-      "humidity": 70,
-      "wind": 11,
-      "code": 0
+      "time": "2026-11-29T14:15",
+      "temp": 20.4,
+      "apparent": 20.5,
+      "humidity": 66,
+      "wind": 17.1,
+      "code": 2
     },
     "christchurch": {
-      "time": "2026-11-29T09:00",
-      "temp": 17.7,
-      "apparent": 18,
-      "humidity": 66,
-      "wind": 0.8,
-      "code": 2
-    },
-    "kaikoura": {
-      "time": "2026-11-29T09:00",
-      "temp": 18.7,
-      "apparent": 19.7,
-      "humidity": 77,
-      "wind": 3.6,
-      "code": 0
-    },
-    "tekapo": {
-      "time": "2026-11-29T09:00",
-      "temp": 12.6,
-      "apparent": 9.6,
-      "humidity": 58,
-      "wind": 10.8,
-      "code": 1
-    },
-    "mtcook": {
-      "time": "2026-11-29T09:00",
-      "temp": 10.3,
-      "apparent": 7.7,
-      "humidity": 77,
-      "wind": 12,
-      "code": 2
-    },
-    "queenstown": {
-      "time": "2026-11-29T09:00",
-      "temp": 12.9,
-      "apparent": 11.9,
-      "humidity": 73,
-      "wind": 3.1,
-      "code": 2
-    },
-    "wanaka": {
-      "time": "2026-11-29T09:00",
-      "temp": 14.1,
-      "apparent": 12.1,
-      "humidity": 70,
-      "wind": 10.8,
+      "time": "2026-11-29T14:15",
+      "temp": 23.8,
+      "apparent": 24.9,
+      "humidity": 39,
+      "wind": 8.5,
       "code": 3
     },
+    "kaikoura": {
+      "time": "2026-11-29T14:15",
+      "temp": 20.3,
+      "apparent": 24.2,
+      "humidity": 77,
+      "wind": 6.4,
+      "code": 1
+    },
+    "tekapo": {
+      "time": "2026-11-29T14:15",
+      "temp": 16.8,
+      "apparent": 14.5,
+      "humidity": 56,
+      "wind": 21,
+      "code": 2
+    },
+    "mtcook": {
+      "time": "2026-11-29T14:15",
+      "temp": 12.9,
+      "apparent": 10.7,
+      "humidity": 85,
+      "wind": 16.1,
+      "code": 3
+    },
+    "queenstown": {
+      "time": "2026-11-29T14:15",
+      "temp": 20.6,
+      "apparent": 19.3,
+      "humidity": 55,
+      "wind": 13.2,
+      "code": 3
+    },
+    "wanaka": {
+      "time": "2026-11-29T14:15",
+      "temp": 17.6,
+      "apparent": 16,
+      "humidity": 62,
+      "wind": 17.4,
+      "code": 2
+    },
     "milford": {
-      "time": "2026-11-29T09:00",
-      "temp": 13.6,
-      "apparent": 12,
-      "humidity": 91,
-      "wind": 15.6,
-      "code": 51
+      "time": "2026-11-29T14:15",
+      "temp": 16,
+      "apparent": 14,
+      "humidity": 81,
+      "wind": 19.9,
+      "code": 3
     }
   }
 }
