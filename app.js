@@ -38,7 +38,7 @@ const tripDays = [
     title: "奥克兰会合与德文港日落",
     city: "AUCKLAND",
     summary: "彭 11:00、索 12:00 抵达。机场会合后先到酒店放下行李，下午去德文港，傍晚登上 Mount Victoria 看日落和马里奥蘑菇。",
-    stay: "住宿待选 · 见住宿安排",
+    stay: "Four Points by Sheraton Auckland · 已预订",
     items: [
       {
         time: "11:00",
@@ -468,7 +468,7 @@ const tripDays = [
     title: "The Adventurer 冰川直升机徒步，包车直达基督城",
     city: "AORAKI / MOUNT COOK · CHRISTCHURCH",
     summary: "从 Hermitage 短途前往库克山机场，08:25 前办理 check-in；活动结束后优先包车经蒂卡波去基督城，GL72 作为备选。",
-    stay: "住宿待选 · 基督城",
+    stay: "Crowne Plaza Christchurch · 已预订",
     items: [
       {
         time: "07:00-07:25",
@@ -520,8 +520,8 @@ const tripDays = [
       },
       {
         time: "17:15-18:00",
-        title: "入住基督城",
-        copy: "包车直接送到酒店；若乘 GL72，则在 Bus Interchange 附近落客或确认酒店送达。"
+        title: "入住 Crowne Plaza Christchurch",
+        copy: "包车直接送到酒店；若乘 GL72，则在 Bus Interchange 附近落客后步行或短途打车前往酒店。"
       }
     ]
   },
@@ -532,7 +532,7 @@ const tripDays = [
     title: "基督城往返凯库拉，出海观鲸",
     city: "CHRISTCHURCH · KAIKOURA",
     summary: "早起乘 InterCity 去凯库拉，参加 Whale Watch 出海，傍晚返回基督城；即使停航也不改变当晚住宿。",
-    stay: "住宿待选 · 基督城连住",
+    stay: "Crowne Plaza Christchurch · 连住",
     items: [
       {
         time: "06:30-07:15",
@@ -978,7 +978,7 @@ function setupChecklist() {
 
 function registerServiceWorker() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("service-worker.js?v=61").catch(() => {
+    navigator.serviceWorker.register("service-worker.js?v=62").catch(() => {
       // The static page still works without service worker support.
     });
   }
