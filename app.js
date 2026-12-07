@@ -465,9 +465,9 @@ const tripDays = [
     date: "2/14",
     day: "D8",
     weekday: "周日",
-    title: "The Adventurer 冰川直升机徒步，包车直达基督城",
+    title: "The Adventurer 冰川直升机徒步，GL72 到基督城",
     city: "AORAKI / MOUNT COOK · CHRISTCHURCH",
-    summary: "从 Hermitage 短途前往库克山机场，08:25 前办理 check-in；活动结束后优先包车经蒂卡波去基督城，GL72 作为备选。",
+    summary: "从 Hermitage 短途前往库克山机场，08:25 前办理 check-in；活动结束后回 Hermitage 午餐，14:00 乘 GL72 到基督城。",
     stay: "Crowne Plaza Christchurch · 已预订",
     items: [
       {
@@ -494,34 +494,28 @@ const tripDays = [
       {
         time: "11:45-12:15",
         title: "活动结束与换装",
-        copy: "在机场取回行李、换装和上洗手间；若活动因天气延迟，立即联系司机调整后续时间。"
+        copy: "在机场取回行李、换装和上洗手间；若活动因天气延迟，立即联系司机和 GL72 客服调整后续安排。"
       },
       {
-        time: "12:15-13:25",
-        title: "包车：库克山机场 → 蒂卡波",
-        copy: "优先让司机直接送往基督城，途中在蒂卡波短暂停留；这样不需要回酒店取行李，行李从早上起一直在车上。"
+        time: "12:15-12:40",
+        title: "预约车：库克山机场 → Hermitage",
+        copy: "带两件大行李回到 Hermitage，约 15-25 分钟；这段继续使用早上的预约车。"
       },
       {
-        time: "13:25-13:55",
-        title: "蒂卡波午餐与休息",
-        copy: "在镇上快速吃午餐；若包车尚未确认到基督城，则 13:40 前返回 Hermitage 的 Aoraki Lobby 候车。"
-      },
-      {
-        time: "13:55-17:15",
-        title: "包车：蒂卡波 → 基督城（优先）",
-        copy: "约 3 小时直达基督城酒店。司机需提前确认固定总价、机场等待费和两件大行李空间。",
-        links: [{ label: "基督城", query: "Christchurch New Zealand" }]
+        time: "12:40-13:35",
+        title: "Hermitage 午餐与候车",
+        copy: "在 Hermitage 快速吃午餐并整理随身物品；13:40 前到 Aoraki Lobby 等候 GL72。若直升机晚于 13:15 才回到 Hermitage，跳过正式午餐直接候车。"
       },
       {
         time: "14:00-19:00",
-        title: "备选：GL72 库克山 → 基督城",
-        copy: "如包车未确认，乘 GL72 观光巴士，提供酒店送达。沿途经过普卡基湖、蒂卡波和坎特伯雷平原。",
+        title: "GL72：库克山 → 基督城",
+        copy: "首选方案。沿途经过普卡基湖、蒂卡波和坎特伯雷平原；若直升机延误导致错过 GL72，再联系预约司机改为包车直达。",
         links: [{ label: "GL72 班次", query: "Mount Cook to Christchurch GL72" }]
       },
       {
-        time: "17:15-18:00",
+        time: "19:00-19:30",
         title: "入住 Crowne Plaza Christchurch",
-        copy: "包车直接送到酒店；若乘 GL72，则在 Bus Interchange 附近落客后步行或短途打车前往酒店。"
+        copy: "GL72 在基督城 Bus Interchange 附近落客，步行或短途打车前往 Crowne Plaza 办理入住。"
       }
     ]
   },
@@ -978,7 +972,7 @@ function setupChecklist() {
 
 function registerServiceWorker() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("service-worker.js?v=62").catch(() => {
+    navigator.serviceWorker.register("service-worker.js?v=63").catch(() => {
       // The static page still works without service worker support.
     });
   }
