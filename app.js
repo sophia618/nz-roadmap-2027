@@ -494,7 +494,7 @@ const tripDays = [
       {
         time: "11:45-12:15",
         title: "活动结束与换装",
-        copy: "在机场取回行李、换装和上洗手间；若活动因天气延迟，立即联系司机和 GL72 客服调整后续安排。"
+        copy: "在机场取回行李、换装和上洗手间；若活动因天气延迟，及时联系 GL72 客服确认后续安排。"
       },
       {
         time: "12:15-12:40",
@@ -509,7 +509,7 @@ const tripDays = [
       {
         time: "14:00-19:00",
         title: "GL72：库克山 → 基督城",
-        copy: "首选方案。沿途经过普卡基湖、蒂卡波和坎特伯雷平原；若直升机延误导致错过 GL72，再联系预约司机改为包车直达。",
+        copy: "沿途经过普卡基湖、蒂卡波和坎特伯雷平原；请提前订座并在 13:40 前到 Aoraki Lobby 候车。",
         links: [{ label: "GL72 班次", query: "Mount Cook to Christchurch GL72" }]
       },
       {
@@ -972,7 +972,7 @@ function setupChecklist() {
 
 function registerServiceWorker() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("service-worker.js?v=63").catch(() => {
+    navigator.serviceWorker.register("service-worker.js?v=64").catch(() => {
       // The static page still works without service worker support.
     });
   }
