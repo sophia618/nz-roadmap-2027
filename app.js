@@ -110,7 +110,7 @@ const tripDays = [
     title: "奥克兰海鲜、短逛与午后飞皇后镇",
     city: "AUCKLAND · QUEENSTOWN",
     summary: "早上退房寄存行李，去 Fish Market 吃海鲜并完成市区短逛，目标午后飞皇后镇，傍晚在湖边购物和晚餐。",
-    stay: "住宿待选 · 见住宿安排",
+    stay: "Novotel Queenstown Lakeside · 已预订",
     items: [
       {
         time: "09:00",
@@ -200,7 +200,7 @@ const tripDays = [
     title: "瓦纳卡湖滨慢游与皮划艇",
     city: "QUEENSTOWN · WANAKA",
     summary: "08:10 去瓦纳卡，按湖滨、Station Park、孤独的树、午餐、皮划艇和购物顺序慢逛，16:15 返回。",
-    stay: "住宿待选 · 见住宿安排",
+    stay: "Novotel Queenstown Lakeside · 连住",
     items: [
       {
         time: "07:20-07:50",
@@ -284,7 +284,7 @@ const tripDays = [
     title: "米尔福德峡湾一日团，返程方案待定",
     city: "QUEENSTOWN · MILFORD SOUND",
     summary: "从皇后镇出发进入峡湾国家公园并乘游船；大巴往返或大巴进飞机回尚未定，官网与携程价格同步比较。",
-    stay: "住宿待选 · 见住宿安排",
+    stay: "Novotel Queenstown Lakeside · 连住",
     items: [
       {
         time: "06:00-06:20",
@@ -972,7 +972,7 @@ function setupChecklist() {
 
 function registerServiceWorker() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("service-worker.js?v=64").catch(() => {
+    navigator.serviceWorker.register("service-worker.js?v=65").catch(() => {
       // The static page still works without service worker support.
     });
   }
