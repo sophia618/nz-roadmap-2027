@@ -523,48 +523,48 @@ const tripDays = [
     date: "2/15",
     day: "D9",
     weekday: "周一",
-    title: "基督城往返凯库拉，出海观鲸",
+    title: "Cheeky Kea 小团凯库拉观鲸一日游",
     city: "CHRISTCHURCH · KAIKOURA",
-    summary: "早起乘 InterCity 去凯库拉，参加 Whale Watch 出海，傍晚返回基督城；即使停航也不改变当晚住宿。",
+    summary: "已预订 Cheeky Kea Tours 小团低碳一日游，08:30 从基督城出发，包含 Whale Watch Kaikoura 出海观鲸，傍晚返回基督城。",
     stay: "Crowne Plaza Christchurch · 连住",
     items: [
       {
-        time: "06:30-07:15",
-        title: "早餐",
-        copy: "早餐要更早结束，为 07:30 的凯库拉巴士留时间；当天只带小背包，大件行李留在基督城酒店。"
+        time: "07:00-08:15",
+        title: "早餐与轻装准备",
+        copy: "当天只带小背包，大件行李留在 Crowne Plaza；准备防风外套、防晒、饮用水和相机。"
       },
       {
-        time: "07:30-10:20",
-        title: "基督城 → 凯库拉",
-        copy: "乘 InterCity 前往凯库拉，抵达后直接去观鲸集合点。班次需在出票时再次核对。",
-        links: [{ label: "Christchurch Bus Interchange", query: "Christchurch Bus Interchange" }]
+        time: "08:15-08:30",
+        title: "按确认单集合",
+        copy: "提前到达 Cheeky Kea Tours 确认单上的接人地点或集合点；08:30 从基督城出发。"
       },
       {
-        time: "10:30-11:00",
-        title: "观鲸集合与简餐",
-        copy: "先到 Whale Watch Kaikoura 完成 check-in，再吃小份午餐或外带，避免空腹出海。"
+        time: "08:30",
+        title: "Cheeky Kea Tours：基督城 → 凯库拉",
+        copy: "小团低碳一日游，包含 Christchurch 往返 Kaikoura 的交通和 Whale Watch Kaikoura 出海项目；具体接人、用餐和返程时间以确认单为准。",
+        links: [{ label: "已预订产品", url: "https://cheekykeatours.rezdy.com/499014/kaikoura-day-trip-from-christchurch-with-whale-watch-small-group-carbon-neutral" }]
       },
       {
-        time: "11:15-14:15",
-        title: "凯库拉出海观鲸",
-        copy: "海上活动受天气影响。结束后保留缓冲，不安排其他远距离景点。",
+        time: "抵达后",
+        title: "Whale Watch Kaikoura 出海观鲸",
+        copy: "由一日团统一安排观鲸场次；海上活动受天气和海况影响，当天不要自行预订其他固定项目。",
         links: [{ label: "Whale Watch Kaikoura", query: "Whale Watch Kaikoura" }]
       },
       {
-        time: "14:15-15:45",
-        title: "凯库拉半岛与午餐",
-        copy: "出海结束后在镇上午餐，视体力走一段 Kaikoura Peninsula 步道。若停航，则把这一段时间延长，但仍按原计划返回。",
+        time: "行程中",
+        title: "凯库拉海岸与自由用餐",
+        copy: "按运营方当天安排利用观鲸前后的时间用餐和看海岸；如观鲸因海况调整，以 Cheeky Kea Tours 通知为准。",
         links: [{ label: "Kaikoura Peninsula", query: "Kaikoura Peninsula Walkway" }]
       },
       {
-        time: "16:35-19:35",
-        title: "凯库拉 → 基督城",
-        copy: "乘下午巴士返回基督城，晚上住基督城。"
+        time: "傍晚",
+        title: "返回基督城",
+        copy: "随小团返回 Christchurch 市区，具体落客点和时间以运营方当天通知为准。"
       },
       {
-        time: "20:00-21:00",
-        title: "基督城晚餐",
-        copy: "回酒店前在基督城吃晚餐，第二天不用再从外地赶机场。"
+        time: "返程后",
+        title: "回 Crowne Plaza 与晚餐",
+        copy: "返回酒店休息并在市内用餐，第二天从基督城机场返程。"
       }
     ]
   },
@@ -972,7 +972,7 @@ function setupChecklist() {
 
 function registerServiceWorker() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("service-worker.js?v=65").catch(() => {
+    navigator.serviceWorker.register("service-worker.js?v=66").catch(() => {
       // The static page still works without service worker support.
     });
   }
