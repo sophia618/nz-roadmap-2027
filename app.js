@@ -210,8 +210,8 @@ const tripDays = [
       {
         time: "08:10-09:56",
         title: "InterCity：皇后镇 → 瓦纳卡",
-        copy: "NZD 80，票价为不可退。以订票页最终上车地点为准，当天不携带大件行李。",
-        links: [{ label: "InterCity 购票", url: "https://www.intercity.co.nz/book-a-trip/bookreturn" }]
+        copy: "已预订 08:10 班次。以上车凭证上的最终地点为准，当天不携带大件行李。",
+        links: [{ label: "InterCity 班次查询", url: "https://www.intercity.co.nz/book-a-trip/bookreturn" }]
       },
       {
         time: "09:56-10:15",
@@ -267,8 +267,8 @@ const tripDays = [
       {
         time: "16:15-17:40",
         title: "SkyDrive：瓦纳卡 → 皇后镇",
-        copy: "16:15 发车，预计 17:40 到皇后镇。可在发车前 1 小时，也就是 15:15 前修改预订。它与去程 InterCity 分开承运，不互为联程保障。",
-        links: [{ label: "SkyDrive 订票", url: "https://www.skydrive.co.nz/queenstown/" }]
+        copy: "已预订 16:15 班次，预计 17:40 到皇后镇。它与去程 InterCity 分开承运，不互为联程保障。",
+        links: [{ label: "SkyDrive 班次查询", url: "https://www.skydrive.co.nz/queenstown/" }]
       },
       {
         time: "18:30-19:30",
@@ -373,7 +373,7 @@ const tripDays = [
       {
         time: "08:05-12:05",
         title: "InterCity：皇后镇 → 蒂卡波",
-        copy: "InterCity 计划班次，约 4 小时；上车点和行李规则以出票信息为准。"
+        copy: "已预订 08:05 班次，约 4 小时；上车点和行李规则以预订确认信息为准。"
       },
       {
         time: "12:15-13:15",
@@ -509,7 +509,7 @@ const tripDays = [
       {
         time: "14:00-19:00",
         title: "GL72：库克山 → 基督城",
-        copy: "沿途经过普卡基湖、蒂卡波和坎特伯雷平原；请提前订座并在 13:40 前到 Aoraki Lobby 候车。",
+        copy: "已预订 14:00 班次，沿途经过普卡基湖、蒂卡波和坎特伯雷平原；13:40 前到 Aoraki Lobby 候车。",
         links: [{ label: "GL72 班次", query: "Mount Cook to Christchurch GL72" }]
       },
       {
@@ -972,7 +972,7 @@ function setupChecklist() {
 
 function registerServiceWorker() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("service-worker.js?v=66").catch(() => {
+    navigator.serviceWorker.register("service-worker.js?v=67").catch(() => {
       // The static page still works without service worker support.
     });
   }

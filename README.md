@@ -27,11 +27,13 @@
 
 凯库拉：2/15 已预订 Cheeky Kea Tours 小团低碳一日游，08:30 从基督城出发，包含 Christchurch-Kaikoura 往返交通及 Whale Watch Kaikoura。返程时刻、接人地点、午餐与天气取消政策以确认单和运营方通知为准。
 
-2/10 瓦纳卡计划：去程 `InterCity 08:10-09:56`，NZD 80，不可退；回程 `SkyDrive 16:15-17:40`。SkyDrive 可在发车前 1 小时修改预订。两家为分开承运，需分别购票。行程以 Lakefront / Station Park / That Wanaka Tree / 湖景午餐 / 皮划艇或湖边休息 / Ardmore St 购物为主，不安排 Lismore Park 上坡线。
+城际交通：InterCity 已预订三段：`2/10 08:10-09:56 皇后镇 → 瓦纳卡`、`2/12 08:05-12:05 皇后镇 → 蒂卡波`、`2/14 14:00-19:00 库克山 → 基督城 GL72`。`2/10 16:15-17:40 瓦纳卡 → 皇后镇` 已预订 SkyDrive。InterCity 与 SkyDrive 为分开承运，不互为联程保障。
+
+2/10 瓦纳卡行程以 Lakefront / Station Park / That Wanaka Tree / 湖景午餐 / 皮划艇或湖边休息 / Ardmore St 购物为主，不安排 Lismore Park 上坡线。
 
 2/11 米尔福德方案待定：RealNZ 官网大巴往返 + 游船 NZD 319/人起，大巴进飞机回 NZD 904/人；携程 2/11 大巴进出 + 游船 ¥1,142/人，套餐 F 车去飞回 ¥3,560/人。下单前需核对取消条款、是否含餐以及飞机停飞后的改大巴保障。
 
-2/12 皇后镇到蒂卡波计划乘 `InterCity 08:05-12:05`。
+2/12 皇后镇到蒂卡波已预订 `InterCity 08:05-12:05`。
 
 2/13 晚已改住库克山，不再安排蒂卡波 Dark Sky Project。可向 Hermitage 确认 Big Sky Stargazing 是否开放；若没有合适团，天气好时在酒店周边安全区域自由观星。
 
