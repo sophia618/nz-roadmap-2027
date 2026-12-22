@@ -950,7 +950,7 @@ function setupChecklist() {
 
 function registerServiceWorker() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("service-worker.js?v=68").catch(() => {
+    navigator.serviceWorker.register("service-worker.js?v=69").catch(() => {
       // The static page still works without service worker support.
     });
   }
