@@ -1,10 +1,10 @@
-const CACHE_NAME = "nz-travel-plan-2027-v67";
+const CACHE_NAME = "nz-travel-plan-2027-v68";
 const WEATHER_URL = new URL("./weather-data.json", self.location).href;
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=67",
-  "./app.js?v=67",
+  "./styles.css?v=68",
+  "./app.js?v=68",
   "./manifest.webmanifest",
   "./assets/hero-aoraki.jpg",
   "./assets/city-auckland-devonport.jpg",

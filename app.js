@@ -281,9 +281,9 @@ const tripDays = [
     date: "2/11",
     day: "D5",
     weekday: "周四",
-    title: "米尔福德峡湾一日团，返程方案待定",
+    title: "米尔福德峡湾大巴往返一日团",
     city: "QUEENSTOWN · MILFORD SOUND",
-    summary: "从皇后镇出发进入峡湾国家公园并乘游船；大巴往返或大巴进飞机回尚未定，官网与携程价格同步比较。",
+    summary: "已预订大巴往返一日团，含米尔福德峡湾游船；早晨从皇后镇出发，晚间返回皇后镇。",
     stay: "Novotel Queenstown Lakeside · 连住",
     items: [
       {
@@ -313,36 +313,14 @@ const tripDays = [
         links: [{ label: "Milford Sound", query: "Milford Sound New Zealand" }]
       },
       {
-        time: "返程方案",
-        title: "四个套餐待比较",
-        copy: "先不锁定，重点比较价格、取消规则和飞机停飞后的改大巴保障。",
-        bullets: [
-          {
-            name: "RealNZ 官网｜大巴往返 + 游船",
-            detail: "NZD 319/人起，出发前 24 小时可改退"
-          },
-          {
-            name: "RealNZ 官网｜大巴进 + 游船 + 飞机回",
-            detail: "NZD 319 + 585 = NZD 904/人，飞机受天气影响"
-          },
-          {
-            name: "携程 2/11｜大巴进出 + 游船",
-            detail: "¥1,142/人，待核对取消条款与是否含餐"
-          },
-          {
-            name: "携程 2/11｜套餐 F 车去飞回",
-            detail: "¥3,560/人，待核对实际承运方与停飞保障"
-          }
-        ],
-        links: [
-          { label: "RealNZ 官网", url: "https://www.realnz.com/en/experiences/day-cruises/milford-sound-day-trip-from-queenstown/" },
-          { label: "携程 2/11 套餐", url: "https://m.ctrip.com/webapp/taro/pages/tnt/detail/product-detail/index?productId=89148644" }
-        ]
+        time: "游船后",
+        title: "大巴返回皇后镇",
+        copy: "按一日团领队通知准时上车，沿原路返回皇后镇；当天不再安排其他固定项目。"
       },
       {
         time: "19:30 左右",
-        title: "大巴方案：返回皇后镇",
-        copy: "只有选择大巴返程时预计约 19:30 到达，全天约 12-13 小时。若选飞机回程，以实际航班到达时间为准。"
+        title: "返回皇后镇",
+        copy: "大巴方案预计约 19:30 到达；具体时间以运营方当天安排为准。"
       },
       {
         time: "19:45-20:30",
@@ -972,7 +950,7 @@ function setupChecklist() {
 
 function registerServiceWorker() {
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("service-worker.js?v=67").catch(() => {
+    navigator.serviceWorker.register("service-worker.js?v=68").catch(() => {
       // The static page still works without service worker support.
     });
   }
