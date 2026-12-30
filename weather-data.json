@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-30T15:11:33.187Z",
+  "generated_at": "2026-12-30T21:25:19.839Z",
   "source": "Open-Meteo",
   "locations": {
     "auckland": {
-      "time": "2026-12-31T04:00",
-      "temp": 19.3,
-      "apparent": 20.2,
-      "humidity": 94,
-      "wind": 14.3,
+      "time": "2026-12-31T10:15",
+      "temp": 24,
+      "apparent": 24.3,
+      "humidity": 65,
+      "wind": 17.8,
       "code": 51
     },
     "christchurch": {
-      "time": "2026-12-31T04:00",
-      "temp": 16.8,
-      "apparent": 17.4,
-      "humidity": 82,
-      "wind": 4.1,
+      "time": "2026-12-31T10:15",
+      "temp": 24.5,
+      "apparent": 25.9,
+      "humidity": 57,
+      "wind": 8.3,
       "code": 1
     },
     "kaikoura": {
-      "time": "2026-12-31T04:00",
-      "temp": 18.1,
-      "apparent": 18.2,
-      "humidity": 72,
-      "wind": 5.4,
-      "code": 0
-    },
-    "tekapo": {
-      "time": "2026-12-31T04:00",
-      "temp": 14,
-      "apparent": 13.3,
-      "humidity": 85,
-      "wind": 7.9,
+      "time": "2026-12-31T10:15",
+      "temp": 23.4,
+      "apparent": 28.4,
+      "humidity": 84,
+      "wind": 3.5,
       "code": 1
     },
+    "tekapo": {
+      "time": "2026-12-31T10:15",
+      "temp": 18.5,
+      "apparent": 16.3,
+      "humidity": 63,
+      "wind": 17.3,
+      "code": 3
+    },
     "mtcook": {
-      "time": "2026-12-31T04:00",
-      "temp": 12.9,
-      "apparent": 11.6,
-      "humidity": 96,
-      "wind": 13.6,
+      "time": "2026-12-31T10:15",
+      "temp": 15.6,
+      "apparent": 13.7,
+      "humidity": 83,
+      "wind": 18.3,
       "code": 51
     },
     "queenstown": {
-      "time": "2026-12-31T04:00",
-      "temp": 15.8,
-      "apparent": 17.1,
-      "humidity": 91,
-      "wind": 0.4,
-      "code": 3
+      "time": "2026-12-31T10:15",
+      "temp": 18.5,
+      "apparent": 20,
+      "humidity": 83,
+      "wind": 2.7,
+      "code": 53
     },
     "wanaka": {
-      "time": "2026-12-31T04:00",
-      "temp": 17,
-      "apparent": 17.6,
-      "humidity": 81,
-      "wind": 4.3,
-      "code": 2
+      "time": "2026-12-31T10:15",
+      "temp": 18.3,
+      "apparent": 19.6,
+      "humidity": 86,
+      "wind": 4.2,
+      "code": 53
     },
     "milford": {
-      "time": "2026-12-31T04:00",
-      "temp": 16.4,
-      "apparent": 16.7,
-      "humidity": 99,
-      "wind": 13.5,
-      "code": 51
+      "time": "2026-12-31T10:15",
+      "temp": 17.1,
+      "apparent": 17.4,
+      "humidity": 98,
+      "wind": 14.7,
+      "code": 95
     }
   }
 }
